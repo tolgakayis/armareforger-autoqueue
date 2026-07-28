@@ -1,0 +1,5 @@
+# Batch files must check out with CRLF - `goto` can misbehave on LF-only .bat files.
+*.bat text eol=crlf
+
+* text=auto
+*.png binary

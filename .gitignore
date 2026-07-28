@@ -1,0 +1,20 @@
+# virtualenv (176 MB, and platform-specific - rebuilt by 0_setup.bat)
+.venv/
+__pycache__/
+*.pyc
+
+# local tooling
+.claude/
+
+# --- everything below is per-user and MUST NOT be published ---
+
+# Full-screen captures of your desktop. These contain your game handle, your avatar,
+# your server list and whatever overlays you have running. Never commit them.
+snapshots/
+
+# Cropped reference images taken from those screenshots.
+templates/
+
+# Your calibration: pixel offsets tuned to your exact resolution and your server's
+# position in your list. Useless (and actively wrong) on anyone else's setup.
+config.json
